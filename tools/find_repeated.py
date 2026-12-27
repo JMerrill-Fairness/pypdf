@@ -224,7 +224,7 @@ _KEEP_PROPERTIES = (
 )
 _KEEP_ENCODING = (
     "left: 256 entries, one escaped code point a line, so each line is the character of its code; under "
-    "coverage it imports in under 2 ms. A data file would hold the same 256 lines and add a loader."
+    "coverage it imports in under 0.5 ms. A data file would hold the same 256 lines and add a loader."
 )
 
 # What became of each instance found in pypdf 7.2.0, by its file and the start of what it names.
