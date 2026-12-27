@@ -79,6 +79,7 @@ You can contribute to `pypdf on GitHub <https://github.com/py-pdf/pypdf>`_.
    dev/pypdf-parsing
    dev/pypdf-writing
    dev/cmaps
+   dev/repeated-code
    dev/deprecations
    dev/documentation
    dev/testing

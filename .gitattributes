@@ -1,0 +1,2 @@
+# The data files are checked out byte for byte, since tools/upstream.py pins the hashes of the copied ones.
+pypdf/_codecs/data/** -text
