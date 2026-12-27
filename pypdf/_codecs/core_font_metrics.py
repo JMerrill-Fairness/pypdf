@@ -23,16 +23,16 @@ def _font(keys: list[list[str]], rows: list[list[int]], font: dict[str, Any]) ->
     descriptor["bbox"] = tuple(descriptor["bbox"])
     return CoreFontMetrics(
         font_descriptor=FontDescriptor(**descriptor),
-        character_widths=dict(zip(keys[font["keys"]], rows[font["widths"]])),
+        character_widths=dict(zip(keys[font["keys"]], rows[font["widths"]], strict=True)),
     )
 
 
 def _load() -> dict[str, CoreFontMetrics]:
     data = json.loads(read_data("core_font_metrics.json"))
     fonts = data["fonts"]
-    metrics = dict(zip(fonts, map(partial(_font, data["keys"], data["widths"]), fonts.values())))
+    metrics = dict(zip(fonts, map(partial(_font, data["keys"], data["widths"]), fonts.values()), strict=True))
     aliases = data["aliases"]
-    metrics.update(zip(aliases, map(metrics.__getitem__, aliases.values())))
+    metrics.update(zip(aliases, map(metrics.__getitem__, aliases.values()), strict=True))
     return metrics
 
 

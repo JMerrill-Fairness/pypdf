@@ -77,7 +77,7 @@ def _load() -> dict[str, str]:
     glyphs.update(_read("glyphNamesToUnicode.txt", " ", _character))
     glyphs.update(adobe)
     glyphs.update(_read("tex_glyphs.txt", ";", _characters))
-    glyphs.update(zip(map("/a{}".format, range(256)), map(chr, range(256))))
+    glyphs.update(zip(map("/a{}".format, range(256)), map(chr, range(256)), strict=True))
     glyphs["/.notdef"] = "□"
     return glyphs
 
