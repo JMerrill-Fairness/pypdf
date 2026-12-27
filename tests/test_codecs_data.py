@@ -201,9 +201,11 @@ def test_characters_decode_code_points_past_the_bmp():
     assert list(characters(["1F557", "0066 0066 0069"])) == ["\U0001f557", "ffi"]
 
 
-def test_bmp_characters_refuse_a_code_point_past_the_bmp():
-    with pytest.raises(ValueError, match="non-hexadecimal"):
-        list(module("pypdf._codecs.adobe_glyphs")._bmp_characters(["1F557"]))
+@pytest.mark.parametrize("code_points", [["1F557"], ["0041", "1F557", "0042"]])
+def test_bmp_characters_refuse_a_code_point_past_the_bmp(code_points):
+    # Python 3.14 words the error otherwise when the odd digit ends the argument.
+    with pytest.raises(ValueError, match=r"fromhex\(\) arg"):
+        list(module("pypdf._codecs.adobe_glyphs")._bmp_characters(code_points))
 
 
 def test_character_refuses_an_entry_of_two_code_points():
