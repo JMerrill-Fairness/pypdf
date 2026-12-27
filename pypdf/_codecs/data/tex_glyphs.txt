@@ -1,0 +1,421 @@
+# Glyph names of TeX fonts and old glyph names, mapped to Unicode by hand for pypdf
+# (https://github.com/py-pdf/pypdf/pull/2016 and https://github.com/py-pdf/pypdf/pull/3935).
+# pypdf reads these after the Adobe Glyph List (glyphlist.txt) and the Glyph Name
+# Formatted Unicode List (glyphNamesToUnicode.txt); no name here is in either of them.
+#
+# Format: as glyphlist.txt, two semicolon-delimited fields:
+#   (1) glyph name
+#   (2) Unicode scalar values, uppercase hexadecimal, separated by spaces
+#
+# A comment before an entry is about that entry. A name commented out has no mapping.
+#
+# cmex10.afm from https://ctan.org/texarchive/fonts/cm/afm
+angleleftBig;2329
+angleleftBigg;2329
+angleleftbig;2329
+angleleftbigg;2329
+anglerightBig;232A
+anglerightBigg;232A
+anglerightbig;232A
+anglerightbigg;232A
+arrowdbldownbt;21D3
+arrowdbluptop;21D1
+# arrowdblvertex: Not mappable?
+arrowdownbt;2193
+arrowuptp;2191
+backslashBig;005C
+backslashBigg;005C
+backslashbig;005C
+backslashbigg;005C
+# bracehoriztipdownleft: Not mappable?
+# bracehoriztipdownright: Not mappable?
+# bracehoriztipupleft: Not mappable?
+# bracehoriztipupright: Not mappable?
+braceleftBig;007B
+braceleftBigg;007B
+braceleftbig;007B
+braceleftbigg;007B
+bracerightBig;007D
+bracerightBigg;007D
+bracerightbig;007D
+bracerightbigg;007D
+bracketleftBig;005B
+bracketleftBigg;005B
+bracketleftbig;005B
+bracketleftbigg;005B
+bracketleftmid;005B
+bracketrightBig;005D
+bracketrightBigg;005D
+bracketrightbig;005D
+bracketrightbigg;005D
+bracketrightmid;005D
+ceilingleftBig;2308
+ceilingleftBigg;2308
+ceilingleftbig;2308
+ceilingleftbigg;2308
+ceilingrightBig;2309
+ceilingrightBigg;2309
+ceilingrightbig;2309
+ceilingrightbigg;2309
+circledotdisplaystyle;2A00
+circledottextstyle;2A00
+circleintegraldisplaystyle;222E
+circleintegraltextstyle;222E
+circlemultiplydisplaystyle;2A02
+circlemultiplytextstyle;2A02
+circleplusdisplaystyle;2A01
+circleplustextstyle;2A01
+circumflexWide;005E
+circumflexWider;005E
+circumflexWidest;005E
+coproductdisplaystyle;2210
+coproducttextstyle;2210
+floorleftBig;230A
+floorleftBigg;230A
+floorleftbig;230A
+floorleftbigg;230A
+floorrightBig;230B
+floorrightBigg;230B
+floorrightbig;230B
+floorrightbigg;230B
+integraldisplaystyle;222B
+integraltextstyle;222B
+intersectiondisplaystyle;22C2
+intersectiontextstyle;22C2
+# linedblvertex: Not mappable?
+# linevertex: Not mappable?
+logicalanddisplaystyle;22C0
+logicalandtextstyle;22C0
+logicalordisplaystyle;22C1
+logicalortextstyle;22C1
+parenleftBig;0028
+parenleftBigg;0028
+parenleftbig;0028
+parenleftbigg;0028
+parenleftmid;0028
+parenrightBig;0029
+parenrightBigg;0029
+parenrightbig;0029
+parenrightbigg;0029
+parenrightmid;0029
+productdisplaystyle;220F
+producttextstyle;220F
+radicalBig;221A
+radicalBigg;221A
+# radicalExtbt: Not mappable?
+# radicalExtmid: Not mappable?
+# radicalExttp: Not mappable?
+radicalbig;221A
+radicalbigg;221A
+slashBig;002F
+slashBigg;002F
+slashbig;002F
+slashbigg;002F
+squareuniondisplaystyle;2A06
+squareuniontextstyle;2A06
+summationdisplaystyle;2211
+summationtextstyle;2211
+tildeWide;02DC
+tildeWider;02DC
+tildeWidest;02DC
+uniondisplaystyle;22C3
+unionplusdisplaystyle;2A04
+unionplustextstyle;2A04
+uniontextstyle;22C3
+#
+# TeX fonts: https://ctan.math.utah.edu/ctan/tex-archive/info/fontname/fontname.html#Encodings-1
+cwm;200B
+# perthousandzero: Not mappable?
+visiblespace;2423
+S_S;1E9E
+ell;2113
+anglearc;22BE
+diameter;2300
+angbracketleftbig;27E8
+angbracketrightbig;27E9
+vextendsingle;23D0
+vextenddouble;2016
+angbracketleftbigg;27E8
+angbracketrightbigg;27E9
+angbracketleftBigg;27E8
+angbracketrightBigg;27E9
+angbracketleftBig;27E8
+angbracketrightBig;27E9
+unionsqtext;2A06
+unionsqdisplay;2A06
+contintegraltext;222E
+contintegraldisplay;222E
+circledottext;2A00
+circledotdisplay;2A00
+circleplustext;2A01
+circleplusdisplay;2A01
+circlemultiplytext;2A02
+circlemultiplydisplay;2A02
+summationtext;2211
+producttext;220F
+integraltext;222B
+uniontext;22C3
+intersectiontext;22C2
+unionmultitext;2A04
+logicalandtext;22C0
+logicalortext;22C1
+summationdisplay;2211
+productdisplay;220F
+integraldisplay;222B
+uniondisplay;22C3
+intersectiondisplay;22C2
+unionmultidisplay;2A04
+logicalanddisplay;22C0
+logicalordisplay;22C1
+coproducttext;2210
+coproductdisplay;2210
+hatwide;02C6
+hatwider;02C6
+hatwidest;02C6
+tildewide;007E
+tildewider;007E
+tildewidest;007E
+radicalbt;221A
+# radicalvertex: Not mappable?
+# radicaltp: Not mappable?
+# arrowvertexdbl: Not mappable?
+arrowtp;2191
+arrowbt;2193
+# bracehtipdownleft: Not mappable?
+# bracehtipdownright: Not mappable?
+# bracehtipupleft: Not mappable?
+# bracehtipupright: Not mappable?
+arrowdbltp;21D1
+arrowdblbt;21D3
+diamondmath;22C4
+circleminus;2296
+circledivide;2298
+circledot;2299
+circlecopyrt;00A9
+equivasymptotic;224D
+precedesequal;227C
+followsequal;227D
+lessmuch;226A
+greatermuch;226B
+follows;227B
+arrownortheast;2197
+arrowsoutheast;2198
+similarequal;2243
+arrownorthwest;2196
+arrowsouthwest;2199
+prime;2032
+owner;220B
+triangle;2206
+triangleinv;25BD
+negationslash;2044
+mapsto;21A6
+Rfractur;211C
+Ifractur;2111
+latticetop;22A4
+unionmulti;2A04
+turnstileleft;22A3
+turnstileright;22A2
+angbracketleft;27E8
+angbracketright;27E9
+bardbl;2016
+arrowbothv;2195
+arrowdblbothv;21D5
+coproduct;2210
+unionsq;2294
+intersectionsq;2293
+subsetsqequal;2291
+supersetsqequal;2292
+epsilon1;03F5
+pi1;03D6
+rho1;03F1
+arrowlefttophalf;21BC
+arrowleftbothalf;21BD
+arrowrighttophalf;21C0
+arrowrightbothalf;21C1
+arrowhookleft;21AA
+arrowhookright;21A9
+triangleleft;25C1
+star;22C6
+flat;266D
+natural;266E
+sharp;266F
+slurbelow;2323
+slurabove;2322
+vector;20D7
+tie;2040
+# suppress: Not mapped?
+Togonek;0162
+#
+# Missing old names. Non-mappable characters have been left out.
+Dbar;0110
+# FFIsmall: As ligature: U+FB03
+FFIsmall;0066 0066 0069
+# FFLsmall: As ligature: U+FB04
+FFLsmall;0066 0066 006C
+# FFsmall: As ligature: U+FB00
+FFsmall;0066 0066
+# FIsmall: As ligature: U+FB01
+FIsmall;0066 0069
+# FLsmall: As ligature: U+FB02
+FLsmall;0066 006C
+Finv;2132
+Germandblssmall;00DF
+Gmir;2141
+Omegainv;2127
+SS;1E9E
+SSsmall;00DF
+Yen;00A5
+anticlockwise;27F2
+approxorequal;224A
+archleftdown;21B6
+archrightdown;21B7
+arrowparrleftright;21C6
+arrowparrrightleft;21C4
+arrowtailleft;21A2
+arrowtailright;21A3
+arrowtripleleft;21DA
+arrowtripleright;21DB
+asteriskcentered;2217
+beth;2136
+circleR;24C7
+circleS;24C8
+circleasterisk;229B
+circleequal;229C
+circlering;229A
+clockFaceEightOclock;1F557
+clockFaceElevenOclock;1F55A
+clockFaceFiveOclock;1F554
+clockFaceFourOclock;1F553
+clockFaceNineOclock;1F558
+clockFaceOneOclock;1F550
+clockFaceSevenOclock;1F556
+clockFaceSixOclock;1F555
+clockFaceTenOclock;1F559
+clockFaceThreeOclock;1F552
+clockFaceTwelveOclock;1F55B
+clockFaceTwoOclock;1F551
+clockwise;27F3
+clockwiseDownwardsAndUpwardsOpenCircleArrows;1F503
+ct;0063 0074
+curlyleft;21AB
+curlyright;21AC
+daleth;2138
+dbar;0111
+dblarrowdwn;21CA
+dblarrowheadleft;219E
+dblarrowheadright;21A0
+dblbracketleft;27E6
+dblbracketright;27E7
+defines;225C
+diamondsolid;25C6
+difference;224F
+dividemultiply;22C7
+downfall;22CE
+epsiloninv;03F6
+equaldotleftright;2252
+equaldotrightleft;2253
+equalorfollows;22DF
+equalorsimilar;2242
+equalsdots;2251
+follownotdbleqv;2ABA
+follownotslnteql;2AB6
+followornoteqvlnt;22E9
+followsorcurly;227D
+followsorequal;227F
+forcesbar;22AA
+geomequivalent;224E
+harpoondownleft;21C3
+harpoondownright;21C2
+harpoonleftright;21CB
+harpoonrightleft;21CC
+harpoonupleft;21BF
+harpoonupright;21BE
+hyphenchar;002D
+hyphenminus;002D
+intercal;22BA
+interrobangdown;2E18
+lessdbleqlgreater;2A8B
+lessdblequal;2266
+lessequalgreater;22DA
+lessnotdblequal;2268
+lessorapproxeql;2A85
+lessorequalslant;2A7D
+lessornotdbleql;2268
+lessornotequal;2268
+lessorsimilar;2272
+longdbls;017F 017F
+longsh;017F 0068
+longsi;017F 0069
+longsl;017F 006C
+longst;017F 0074
+multicloseleft;22C9
+multicloseright;22CA
+multiopenleft;22CB
+multiopenright;22CC
+notapproxequal;2247
+notarrowboth;21AE
+notarrowleft;219A
+notarrowright;219B
+notbar;2224
+notdblarrowboth;21CE
+notdblarrowleft;21CD
+notdblarrowright;21CF
+notfollows;2281
+notfollowsoreql;22E1
+notforces;22AE
+notforcesextra;22AF
+notgreaterequal;2271
+notlessequal;2270
+notsatisfies;22AD
+notsimilar;2241
+notsubseteql;2288
+notsubsetoreql;228A
+notsuperseteql;2289
+notsupersetoreql;228B
+nottriangeqlleft;22EC
+nottriangeqlright;22ED
+nottriangleleft;22EA
+nottriangleright;22EB
+notturnstile;22AC
+orunderscore;22BB
+planckover2pi;210F
+planckover2pi1;210F
+precedenotdbleqv;2AB9
+precedenotslnteql;2AB5
+precedeornoteqvlnt;22E8
+precedesorcurly;227C
+primereverse;2035
+punctdash;2014
+rangedash;2013
+revasymptequal;22CD
+revsimilar;223D
+rightanglene;231D
+rightanglenw;231C
+rightanglese;231F
+rightanglesw;231E
+ringingBell;1F56D
+satisfies;22A8
+square;25A1
+squaredot;22A1
+squareminus;229F
+squaremultiply;22A0
+squareplus;229E
+squaresolid;25A0
+squiggleleftright;21AD
+squiggleright;219D
+st;0073 0074
+subsetdblequal;2AC5
+subsetnoteql;228A
+subsetornotdbleql;2ACB
+supersetdbl;22D1
+supersetdblequal;2AC6
+supersetnoteql;228B
+supersetornotdbleql;2ACC
+triangledownsld;25BC
+triangleleftequal;22B4
+triangleleftsld;25C0
+trianglerightequal;22B5
+trianglerightsld;25B6
+trianglesolid;25B2
+uprise;22CF
+visualspace;2423
