@@ -9,7 +9,8 @@ repos:
     -   id: check-yaml
     -   id: debug-statements
     -   id: end-of-file-fixer
-        exclude: "resources/.*|docs/make.bat"
+        # glyphNamesToUnicode.txt is a copy of the upstream file, which has no newline at its end.
+        exclude: "resources/.*|docs/make.bat|pypdf/_codecs/data/glyphNamesToUnicode.txt"
     -   id: fix-byte-order-marker
     -   id: trailing-whitespace
     -   id: mixed-line-ending

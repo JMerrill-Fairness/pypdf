@@ -2,16 +2,15 @@
 """
 Generate pypdf modules from the AFM files of the 14 Adobe Core fonts.
 
-Without arguments, print the Font dataclasses for the 14 Adobe Core fonts:
-
-    python resources/afm_to_dataclass.py > pypdf/_codecs/core_font_metrics.py
-
-With --encoding, print the built-in encoding of the Symbol or ZapfDingbats font instead.
-The character codes and glyph names are taken from the AFM file, the Unicode values
-of the glyph names from the Adobe Glyph List:
+Print the built-in encoding of the Symbol or ZapfDingbats font. The character codes and
+glyph names are taken from the AFM file, the Unicode values of the glyph names from the
+Adobe Glyph List:
 
     python resources/afm_to_dataclass.py --encoding Symbol > pypdf/_codecs/symbol.py
     python resources/afm_to_dataclass.py --encoding ZapfDingbats > pypdf/_codecs/zapfding.py
+
+The metrics of the 14 fonts are built by tools/build_core_font_metrics.py, into
+pypdf/_codecs/data/core_font_metrics.json.
 """
 import argparse
 import re
@@ -226,18 +225,6 @@ class Parser:
         result.append("    ),")
         return result
 
-    def get_font_data(self) -> str:
-        data = [
-            (
-                "from pypdf.generic._font import CoreFontMetrics, FontDescriptor\n\n"
-                "CORE_FONT_METRICS: dict[str, CoreFontMetrics] = {"
-            ),
-        ]
-        for name, font_data in self.files.items():
-            data.extend(self._handle_font(name, font_data))
-        data.append("}\n")
-        return "\n".join(data)
-
     def get_encoding_data(self, font: str) -> str:
         """
         Generate the built-in encoding of a symbolic font as a list of 256 Unicode characters.
@@ -296,15 +283,12 @@ argument_parser = argparse.ArgumentParser(
 argument_parser.add_argument(
     "--encoding",
     choices=ENCODINGS,
-    help="print the built-in encoding of this font instead of the metrics of all core fonts",
+    required=True,
+    help="print the built-in encoding of this font",
 )
 arguments = argument_parser.parse_args()
 
 parser = Parser()
 parser.get_fonts()
 
-if arguments.encoding:
-    print(parser.get_encoding_data(arguments.encoding), end="")
-else:
-    print(parser.get_disclaimer())
-    print(parser.get_font_data())
+print(parser.get_encoding_data(arguments.encoding), end="")
