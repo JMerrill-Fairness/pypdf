@@ -54,7 +54,7 @@ def literal(node: ast.expr) -> Any:
         return constructor(**{keyword.arg: literal(keyword.value) for keyword in node.keywords})
     if isinstance(node, ast.Dict):
         assert None not in node.keys
-        return {literal(key): literal(value) for key, value in zip(node.keys, node.values)}  # type: ignore[arg-type]
+        return {literal(key): literal(value) for key, value in zip(node.keys, node.values, strict=True)}  # type: ignore[arg-type]
     if isinstance(node, ast.Tuple):
         return tuple(literal(element) for element in node.elts)
     return ast.literal_eval(node)
