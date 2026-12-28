@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798405189052,
+  "lastUpdate": 1798464579128,
   "repoUrl": "https://github.com/JMerrill-Fairness/pypdf",
   "entries": {
     "CPython Benchmark": [
@@ -139727,6 +139727,72 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0017524779962651898",
             "extra": "mean: 447.9882928000052 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "76137333+JMerrill-Fairness@users.noreply.github.com",
+            "name": "JMerrill-Fairness",
+            "username": "JMerrill-Fairness"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "652f27852298f0f9a5b58a2066699430863870e5",
+          "message": "Merge pull request #1 from JMerrill-Fairness/data-driven-tables\n\nENH: Load the glyph names and core font metrics from data files",
+          "timestamp": "2026-12-27T12:55:04-08:00",
+          "tree_id": "5729c3a074164dbbbad6a60b366b1783934f6d1a",
+          "url": "https://github.com/JMerrill-Fairness/pypdf/commit/652f27852298f0f9a5b58a2066699430863870e5"
+        },
+        "date": 1798464564409,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/bench.py::test_page_operations",
+            "value": 13.542474980792266,
+            "unit": "iter/sec",
+            "range": "stddev: 0.005975504403839963",
+            "extra": "mean: 73.84174616665955 msec\nrounds: 12"
+          },
+          {
+            "name": "tests/bench.py::test_merge",
+            "value": 34.83637142616128,
+            "unit": "iter/sec",
+            "range": "stddev: 0.007160054157705249",
+            "extra": "mean: 28.70563032431742 msec\nrounds: 37"
+          },
+          {
+            "name": "tests/bench.py::test_text_extraction",
+            "value": 0.6357465087086313,
+            "unit": "iter/sec",
+            "range": "stddev: 0.023184646056617804",
+            "extra": "mean: 1.5729539781999962 sec\nrounds: 5"
+          },
+          {
+            "name": "tests/bench.py::test_read_string_from_stream_performance",
+            "value": 30.69588728177275,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00095531544071278",
+            "extra": "mean: 32.57765416000211 msec\nrounds: 25"
+          },
+          {
+            "name": "tests/bench.py::test_image_new_property_performance",
+            "value": 0.201285611320274,
+            "unit": "iter/sec",
+            "range": "stddev: 0.005940402397300744",
+            "extra": "mean: 4.968064996999999 sec\nrounds: 5"
+          },
+          {
+            "name": "tests/bench.py::test_large_compressed_image_performance",
+            "value": 1.9484915700096586,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0011686124804316834",
+            "extra": "mean: 513.2175141999937 msec\nrounds: 5"
           }
         ]
       }
